@@ -1,0 +1,21 @@
+{
+  "calibration.svg": "40d415c6d5c658a05599601b9f5f6e9ab1644fc1f013f128438cee6a3c6efd74",
+  "codetable.txt": "0040e7a173a06d1167447b2bbc4315ee1380fa3c25db321b9fd7d97ada0721bf",
+  "config.json": "ebd0c9025ea3587ab5a8bdfad0b3773c56ef2bee2a0e95c2a70e08836a979b2c",
+  "decisions.jsonl": "be62ab527b98246991568ccfb776000b0b2011c09699ccf15bd2c6cedade9659",
+  "logistic.joblib": "9a1e712403e6ff3156068afb9b4fa16b8ad34b101eb90bab4f0da300d0bb97e7",
+  "provenance.json": "45aa7e885b4050cf7c599dc8690c8452baf5b39cac7e44f4be422469e4c4ecc9",
+  "read_SouthGermanCredit.R": "92340012c6387dcc0fea9dcf47e2cc9659cda93c21bd688f3f694f0f0229ed68",
+  "report.json": "9a03b77aace124699f3ba4acd9f18166e4178b0b92834a3440feb9298e77cd0d",
+  "RESULTS.md": "2427d54b7aa19807b675e6eb56b34dd00248630c59f413573017c7841fd39d5e",
+  "split.json": "b0f8e833489e36af90fa3f3b77436265ec1f5a3180ab9caea967a5fecd009618",
+  "tree.joblib": "c0f115787f3d503689682f1fe6a958294f9220c7c27e344f03e3b83db9a7550c",
+  "source/data.py": "6d53d2a23ba5621abef9989ed0fe0a10808421dc8672172ee19317e817c982cc",
+  "source/experiment.py": "a9a4555bf15a6bd6ee060136fc3720ef8940c834a579a70aa723eb87ac7961eb",
+  "source/metrics.py": "5d1f8c905d9a36a4bbf02dfe4cff879c2842983387947c8fcaf11d044f9d451e",
+  "source/reporting.py": "e30389ae9b7970481bbafe1848bf3c3b29a9d7458a869a7aa400f2c3c62b44a9",
+  "source/requirements.txt": "4ed4beb815c1d769f98d04f548c0fc9af22eb483c4765e5ea5c398e635f6244c",
+  "source/review.py": "f1c5145b08206d232cb8d661dfff78037da0d48ba29168fa1e9deb40b4c53316",
+  "source/server.py": "a47402ff6a6d5cefd1cb6e460d1399ac8e70ca758068dfab4dfb5583a5dc28bc",
+  "source/__init__.py": "34e8a0a07f63afc5a191fd20697d0ee7e0ed1d1fcbe8648cb908e521e3a7e683"
+}

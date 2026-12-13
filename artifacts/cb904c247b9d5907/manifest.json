@@ -1,0 +1,16 @@
+{
+  "codetable.txt": "0040e7a173a06d1167447b2bbc4315ee1380fa3c25db321b9fd7d97ada0721bf",
+  "config.json": "be7007675bfc563bcfacb24a376abb3004eff3e0f07f407fedbdb836132db3fc",
+  "decisions.jsonl": "a29555fa73d3e5990ce7e7d9caa88d2c6ff03ca547a6f08a185e9f12d218cf06",
+  "logistic.joblib": "9a1e712403e6ff3156068afb9b4fa16b8ad34b101eb90bab4f0da300d0bb97e7",
+  "provenance.json": "45aa7e885b4050cf7c599dc8690c8452baf5b39cac7e44f4be422469e4c4ecc9",
+  "read_SouthGermanCredit.R": "92340012c6387dcc0fea9dcf47e2cc9659cda93c21bd688f3f694f0f0229ed68",
+  "report.json": "5173943734212c6392dca0c10ff94e163aa6e7e51f91a32f16bf8da54f7a3c64",
+  "split.json": "b0f8e833489e36af90fa3f3b77436265ec1f5a3180ab9caea967a5fecd009618",
+  "tree.joblib": "c0f115787f3d503689682f1fe6a958294f9220c7c27e344f03e3b83db9a7550c",
+  "source/data.py": "6d53d2a23ba5621abef9989ed0fe0a10808421dc8672172ee19317e817c982cc",
+  "source/experiment.py": "fde733ad88232bac4e98943dac493c7340fa08da3538e7e5f077a3d9addef634",
+  "source/metrics.py": "5d1f8c905d9a36a4bbf02dfe4cff879c2842983387947c8fcaf11d044f9d451e",
+  "source/review.py": "f1c5145b08206d232cb8d661dfff78037da0d48ba29168fa1e9deb40b4c53316",
+  "source/__init__.py": "34e8a0a07f63afc5a191fd20697d0ee7e0ed1d1fcbe8648cb908e521e3a7e683"
+}

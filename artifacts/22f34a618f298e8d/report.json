@@ -1,0 +1,1044 @@
+{
+  "run_id": "22f34a618f298e8d",
+  "selection": {
+    "model": "logistic",
+    "criterion": "Maximum validation balanced accuracy at validation-selected threshold; ties lower validation Brier",
+    "validation": {
+      "logistic": {
+        "selected_threshold": 0.2599999999999999,
+        "balanced_accuracy": 0.725,
+        "brier": 0.1706773259409595
+      },
+      "tree": {
+        "selected_threshold": 0.2899999999999999,
+        "balanced_accuracy": 0.6904761904761905,
+        "brier": 0.18970323706274173
+      }
+    }
+  },
+  "test": {
+    "logistic": {
+      "fixed_0.5": {
+        "threshold": 0.5,
+        "roc_auc": 0.7934523809523809,
+        "auc_bootstrap95": [
+          0.7298734127452138,
+          0.8546046873621272
+        ],
+        "brier": 0.16540158092958207,
+        "brier_bootstrap95": [
+          0.13588767422759487,
+          0.19505959680429946
+        ],
+        "balanced_accuracy": 0.6904761904761905,
+        "n": 200,
+        "bad_count": 60,
+        "confusion_tn_fp_fn_tp": [
+          121,
+          19,
+          29,
+          31
+        ],
+        "fpr": {
+          "events": 19,
+          "denominator": 140,
+          "rate": 0.1357142857142857,
+          "wilson95": [
+            0.08863473719289164,
+            0.20225120879053785
+          ]
+        },
+        "fnr": {
+          "events": 29,
+          "denominator": 60,
+          "rate": 0.48333333333333334,
+          "wilson95": [
+            0.36175049539732784,
+            0.6069218996740751
+          ]
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 87,
+            "mean_score": 0.09076437889770249,
+            "observed_bad_fraction": 0.12643678160919541
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 47,
+            "mean_score": 0.29709903407428545,
+            "observed_bad_fraction": 0.2553191489361702
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6000000000000001,
+            "n": 27,
+            "mean_score": 0.49302431980945394,
+            "observed_bad_fraction": 0.5185185185185185
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.8,
+            "n": 27,
+            "mean_score": 0.6971150611904918,
+            "observed_bad_fraction": 0.48148148148148145
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 12,
+            "mean_score": 0.8890153917130547,
+            "observed_bad_fraction": 0.8333333333333334
+          }
+        ],
+        "age_groups": {
+          "25": {
+            "age<25": {
+              "n": 37,
+              "bad_count": 17,
+              "confusion_tn_fp_fn_tp": [
+                14,
+                6,
+                5,
+                12
+              ],
+              "fpr": {
+                "events": 6,
+                "denominator": 20,
+                "rate": 0.3,
+                "wilson95": [
+                  0.1454772448676043,
+                  0.5189728183535235
+                ]
+              },
+              "fnr": {
+                "events": 5,
+                "denominator": 17,
+                "rate": 0.29411764705882354,
+                "wilson95": [
+                  0.1327998961029523,
+                  0.5313311006653985
+                ]
+              }
+            },
+            "age>=25": {
+              "n": 163,
+              "bad_count": 43,
+              "confusion_tn_fp_fn_tp": [
+                107,
+                13,
+                24,
+                19
+              ],
+              "fpr": {
+                "events": 13,
+                "denominator": 120,
+                "rate": 0.10833333333333334,
+                "wilson95": [
+                  0.06441141154173441,
+                  0.17655360215291668
+                ]
+              },
+              "fnr": {
+                "events": 24,
+                "denominator": 43,
+                "rate": 0.5581395348837209,
+                "wilson95": [
+                  0.41107614452824104,
+                  0.6956669016082949
+                ]
+              }
+            }
+          },
+          "30": {
+            "age<30": {
+              "n": 89,
+              "bad_count": 37,
+              "confusion_tn_fp_fn_tp": [
+                43,
+                9,
+                14,
+                23
+              ],
+              "fpr": {
+                "events": 9,
+                "denominator": 52,
+                "rate": 0.17307692307692307,
+                "wilson95": [
+                  0.09382474391310205,
+                  0.29730864124480794
+                ]
+              },
+              "fnr": {
+                "events": 14,
+                "denominator": 37,
+                "rate": 0.3783783783783784,
+                "wilson95": [
+                  0.24063999175798265,
+                  0.5389956956078235
+                ]
+              }
+            },
+            "age>=30": {
+              "n": 111,
+              "bad_count": 23,
+              "confusion_tn_fp_fn_tp": [
+                78,
+                10,
+                15,
+                8
+              ],
+              "fpr": {
+                "events": 10,
+                "denominator": 88,
+                "rate": 0.11363636363636363,
+                "wilson95": [
+                  0.06290800375101355,
+                  0.1966856386718577
+                ]
+              },
+              "fnr": {
+                "events": 15,
+                "denominator": 23,
+                "rate": 0.6521739130434783,
+                "wilson95": [
+                  0.44890335377263,
+                  0.8118872406120227
+                ]
+              }
+            }
+          },
+          "35": {
+            "age<35": {
+              "n": 124,
+              "bad_count": 46,
+              "confusion_tn_fp_fn_tp": [
+                62,
+                16,
+                20,
+                26
+              ],
+              "fpr": {
+                "events": 16,
+                "denominator": 78,
+                "rate": 0.20512820512820512,
+                "wilson95": [
+                  0.13039795219832023,
+                  0.307539730452461
+                ]
+              },
+              "fnr": {
+                "events": 20,
+                "denominator": 46,
+                "rate": 0.43478260869565216,
+                "wilson95": [
+                  0.3020926277801995,
+                  0.5775256630570501
+                ]
+              }
+            },
+            "age>=35": {
+              "n": 76,
+              "bad_count": 14,
+              "confusion_tn_fp_fn_tp": [
+                59,
+                3,
+                9,
+                5
+              ],
+              "fpr": {
+                "events": 3,
+                "denominator": 62,
+                "rate": 0.04838709677419355,
+                "wilson95": [
+                  0.016591685850580726,
+                  0.1328803792732396
+                ]
+              },
+              "fnr": {
+                "events": 9,
+                "denominator": 14,
+                "rate": 0.6428571428571429,
+                "wilson95": [
+                  0.38764423103907397,
+                  0.8365526824644587
+                ]
+              }
+            }
+          }
+        }
+      },
+      "validation_selected": {
+        "threshold": 0.2599999999999999,
+        "roc_auc": 0.7934523809523809,
+        "auc_bootstrap95": [
+          0.7298734127452138,
+          0.8546046873621272
+        ],
+        "brier": 0.16540158092958207,
+        "brier_bootstrap95": [
+          0.13588767422759487,
+          0.19505959680429946
+        ],
+        "balanced_accuracy": 0.7202380952380952,
+        "n": 200,
+        "bad_count": 60,
+        "confusion_tn_fp_fn_tp": [
+          92,
+          48,
+          13,
+          47
+        ],
+        "fpr": {
+          "events": 48,
+          "denominator": 140,
+          "rate": 0.34285714285714286,
+          "wilson95": [
+            0.2693706116381197,
+            0.4247370513351244
+          ]
+        },
+        "fnr": {
+          "events": 13,
+          "denominator": 60,
+          "rate": 0.21666666666666667,
+          "wilson95": [
+            0.13123044048190308,
+            0.33620027573194783
+          ]
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 87,
+            "mean_score": 0.09076437889770249,
+            "observed_bad_fraction": 0.12643678160919541
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 47,
+            "mean_score": 0.29709903407428545,
+            "observed_bad_fraction": 0.2553191489361702
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6000000000000001,
+            "n": 27,
+            "mean_score": 0.49302431980945394,
+            "observed_bad_fraction": 0.5185185185185185
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.8,
+            "n": 27,
+            "mean_score": 0.6971150611904918,
+            "observed_bad_fraction": 0.48148148148148145
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 12,
+            "mean_score": 0.8890153917130547,
+            "observed_bad_fraction": 0.8333333333333334
+          }
+        ],
+        "age_groups": {
+          "25": {
+            "age<25": {
+              "n": 37,
+              "bad_count": 17,
+              "confusion_tn_fp_fn_tp": [
+                9,
+                11,
+                2,
+                15
+              ],
+              "fpr": {
+                "events": 11,
+                "denominator": 20,
+                "rate": 0.55,
+                "wilson95": [
+                  0.34208534245034233,
+                  0.7418021417443759
+                ]
+              },
+              "fnr": {
+                "events": 2,
+                "denominator": 17,
+                "rate": 0.11764705882352941,
+                "wilson95": [
+                  0.03287977376379267,
+                  0.3433635059488588
+                ]
+              }
+            },
+            "age>=25": {
+              "n": 163,
+              "bad_count": 43,
+              "confusion_tn_fp_fn_tp": [
+                83,
+                37,
+                11,
+                32
+              ],
+              "fpr": {
+                "events": 37,
+                "denominator": 120,
+                "rate": 0.30833333333333335,
+                "wilson95": [
+                  0.23272736988916298,
+                  0.39582997723800684
+                ]
+              },
+              "fnr": {
+                "events": 11,
+                "denominator": 43,
+                "rate": 0.2558139534883721,
+                "wilson95": [
+                  0.14929517123808245,
+                  0.40238403498846675
+                ]
+              }
+            }
+          },
+          "30": {
+            "age<30": {
+              "n": 89,
+              "bad_count": 37,
+              "confusion_tn_fp_fn_tp": [
+                31,
+                21,
+                6,
+                31
+              ],
+              "fpr": {
+                "events": 21,
+                "denominator": 52,
+                "rate": 0.40384615384615385,
+                "wilson95": [
+                  0.2815973387185887,
+                  0.5393242451513848
+                ]
+              },
+              "fnr": {
+                "events": 6,
+                "denominator": 37,
+                "rate": 0.16216216216216217,
+                "wilson95": [
+                  0.07651207234011151,
+                  0.3113648370093497
+                ]
+              }
+            },
+            "age>=30": {
+              "n": 111,
+              "bad_count": 23,
+              "confusion_tn_fp_fn_tp": [
+                61,
+                27,
+                7,
+                16
+              ],
+              "fpr": {
+                "events": 27,
+                "denominator": 88,
+                "rate": 0.3068181818181818,
+                "wilson95": [
+                  0.2202353054644818,
+                  0.4095615157469539
+                ]
+              },
+              "fnr": {
+                "events": 7,
+                "denominator": 23,
+                "rate": 0.30434782608695654,
+                "wilson95": [
+                  0.15604024453214022,
+                  0.508657562687592
+                ]
+              }
+            }
+          },
+          "35": {
+            "age<35": {
+              "n": 124,
+              "bad_count": 46,
+              "confusion_tn_fp_fn_tp": [
+                45,
+                33,
+                9,
+                37
+              ],
+              "fpr": {
+                "events": 33,
+                "denominator": 78,
+                "rate": 0.4230769230769231,
+                "wilson95": [
+                  0.31959060348175483,
+                  0.533784444166275
+                ]
+              },
+              "fnr": {
+                "events": 9,
+                "denominator": 46,
+                "rate": 0.1956521739130435,
+                "wilson95": [
+                  0.10650610134398542,
+                  0.3317125892298462
+                ]
+              }
+            },
+            "age>=35": {
+              "n": 76,
+              "bad_count": 14,
+              "confusion_tn_fp_fn_tp": [
+                47,
+                15,
+                4,
+                10
+              ],
+              "fpr": {
+                "events": 15,
+                "denominator": 62,
+                "rate": 0.24193548387096775,
+                "wilson95": [
+                  0.15245896205333753,
+                  0.3615250751602741
+                ]
+              },
+              "fnr": {
+                "events": 4,
+                "denominator": 14,
+                "rate": 0.2857142857142857,
+                "wilson95": [
+                  0.11721378644576919,
+                  0.5464908432989318
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "tree": {
+      "fixed_0.5": {
+        "threshold": 0.5,
+        "roc_auc": 0.7405357142857143,
+        "auc_bootstrap95": [
+          0.6700902991932979,
+          0.8115413779347206
+        ],
+        "brier": 0.18192796445589862,
+        "brier_bootstrap95": [
+          0.15477724290170503,
+          0.20921457656232684
+        ],
+        "balanced_accuracy": 0.6714285714285715,
+        "n": 200,
+        "bad_count": 60,
+        "confusion_tn_fp_fn_tp": [
+          104,
+          36,
+          24,
+          36
+        ],
+        "fpr": {
+          "events": 36,
+          "denominator": 140,
+          "rate": 0.2571428571428571,
+          "wilson95": [
+            0.191910486479769,
+            0.33534681084251733
+          ]
+        },
+        "fnr": {
+          "events": 24,
+          "denominator": 60,
+          "rate": 0.4,
+          "wilson95": [
+            0.2856949053488255,
+            0.5263394650795924
+          ]
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 63,
+            "mean_score": 0.053724407637451115,
+            "observed_bad_fraction": 0.07936507936507936
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 65,
+            "mean_score": 0.29453370800540607,
+            "observed_bad_fraction": 0.2923076923076923
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6000000000000001,
+            "n": 25,
+            "mean_score": 0.5306122448979592,
+            "observed_bad_fraction": 0.4
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.8,
+            "n": 47,
+            "mean_score": 0.6218487394957986,
+            "observed_bad_fraction": 0.5531914893617021
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_score": null,
+            "observed_bad_fraction": null
+          }
+        ],
+        "age_groups": {
+          "25": {
+            "age<25": {
+              "n": 37,
+              "bad_count": 17,
+              "confusion_tn_fp_fn_tp": [
+                9,
+                11,
+                5,
+                12
+              ],
+              "fpr": {
+                "events": 11,
+                "denominator": 20,
+                "rate": 0.55,
+                "wilson95": [
+                  0.34208534245034233,
+                  0.7418021417443759
+                ]
+              },
+              "fnr": {
+                "events": 5,
+                "denominator": 17,
+                "rate": 0.29411764705882354,
+                "wilson95": [
+                  0.1327998961029523,
+                  0.5313311006653985
+                ]
+              }
+            },
+            "age>=25": {
+              "n": 163,
+              "bad_count": 43,
+              "confusion_tn_fp_fn_tp": [
+                95,
+                25,
+                19,
+                24
+              ],
+              "fpr": {
+                "events": 25,
+                "denominator": 120,
+                "rate": 0.20833333333333334,
+                "wilson95": [
+                  0.14528439608109694,
+                  0.2894767843298135
+                ]
+              },
+              "fnr": {
+                "events": 19,
+                "denominator": 43,
+                "rate": 0.4418604651162791,
+                "wilson95": [
+                  0.30433309839170514,
+                  0.5889238554717591
+                ]
+              }
+            }
+          },
+          "30": {
+            "age<30": {
+              "n": 89,
+              "bad_count": 37,
+              "confusion_tn_fp_fn_tp": [
+                35,
+                17,
+                14,
+                23
+              ],
+              "fpr": {
+                "events": 17,
+                "denominator": 52,
+                "rate": 0.3269230769230769,
+                "wilson95": [
+                  0.21522074458569176,
+                  0.4624381063802606
+                ]
+              },
+              "fnr": {
+                "events": 14,
+                "denominator": 37,
+                "rate": 0.3783783783783784,
+                "wilson95": [
+                  0.24063999175798265,
+                  0.5389956956078235
+                ]
+              }
+            },
+            "age>=30": {
+              "n": 111,
+              "bad_count": 23,
+              "confusion_tn_fp_fn_tp": [
+                69,
+                19,
+                10,
+                13
+              ],
+              "fpr": {
+                "events": 19,
+                "denominator": 88,
+                "rate": 0.2159090909090909,
+                "wilson95": [
+                  0.1428082469491878,
+                  0.3127753136558646
+                ]
+              },
+              "fnr": {
+                "events": 10,
+                "denominator": 23,
+                "rate": 0.43478260869565216,
+                "wilson95": [
+                  0.25634635325674215,
+                  0.6318862491498354
+                ]
+              }
+            }
+          },
+          "35": {
+            "age<35": {
+              "n": 124,
+              "bad_count": 46,
+              "confusion_tn_fp_fn_tp": [
+                52,
+                26,
+                17,
+                29
+              ],
+              "fpr": {
+                "events": 26,
+                "denominator": 78,
+                "rate": 0.3333333333333333,
+                "wilson95": [
+                  0.23872670036358598,
+                  0.44358590287381205
+                ]
+              },
+              "fnr": {
+                "events": 17,
+                "denominator": 46,
+                "rate": 0.3695652173913043,
+                "wilson95": [
+                  0.24523754590839622,
+                  0.513999035766103
+                ]
+              }
+            },
+            "age>=35": {
+              "n": 76,
+              "bad_count": 14,
+              "confusion_tn_fp_fn_tp": [
+                52,
+                10,
+                7,
+                7
+              ],
+              "fpr": {
+                "events": 10,
+                "denominator": 62,
+                "rate": 0.16129032258064516,
+                "wilson95": [
+                  0.09004068870309086,
+                  0.2720633601397744
+                ]
+              },
+              "fnr": {
+                "events": 7,
+                "denominator": 14,
+                "rate": 0.5,
+                "wilson95": [
+                  0.26799202452413634,
+                  0.7320079754758637
+                ]
+              }
+            }
+          }
+        }
+      },
+      "validation_selected": {
+        "threshold": 0.2899999999999999,
+        "roc_auc": 0.7405357142857143,
+        "auc_bootstrap95": [
+          0.6700902991932979,
+          0.8115413779347206
+        ],
+        "brier": 0.18192796445589862,
+        "brier_bootstrap95": [
+          0.15477724290170503,
+          0.20921457656232684
+        ],
+        "balanced_accuracy": 0.6892857142857143,
+        "n": 200,
+        "bad_count": 60,
+        "confusion_tn_fp_fn_tp": [
+          67,
+          73,
+          6,
+          54
+        ],
+        "fpr": {
+          "events": 73,
+          "denominator": 140,
+          "rate": 0.5214285714285715,
+          "wilson95": [
+            0.4392192052347867,
+            0.6024933861779527
+          ]
+        },
+        "fnr": {
+          "events": 6,
+          "denominator": 60,
+          "rate": 0.1,
+          "wilson95": [
+            0.04664283447388416,
+            0.20149464723978772
+          ]
+        },
+        "calibration_bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.2,
+            "n": 63,
+            "mean_score": 0.053724407637451115,
+            "observed_bad_fraction": 0.07936507936507936
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.4,
+            "n": 65,
+            "mean_score": 0.29453370800540607,
+            "observed_bad_fraction": 0.2923076923076923
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.6000000000000001,
+            "n": 25,
+            "mean_score": 0.5306122448979592,
+            "observed_bad_fraction": 0.4
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.8,
+            "n": 47,
+            "mean_score": 0.6218487394957986,
+            "observed_bad_fraction": 0.5531914893617021
+          },
+          {
+            "lower": 0.8,
+            "upper": 1.0,
+            "n": 0,
+            "mean_score": null,
+            "observed_bad_fraction": null
+          }
+        ],
+        "age_groups": {
+          "25": {
+            "age<25": {
+              "n": 37,
+              "bad_count": 17,
+              "confusion_tn_fp_fn_tp": [
+                5,
+                15,
+                1,
+                16
+              ],
+              "fpr": {
+                "events": 15,
+                "denominator": 20,
+                "rate": 0.75,
+                "wilson95": [
+                  0.531299122381256,
+                  0.8881382985923343
+                ]
+              },
+              "fnr": {
+                "events": 1,
+                "denominator": 17,
+                "rate": 0.058823529411764705,
+                "wilson95": [
+                  0.010460400984997592,
+                  0.26982030637575405
+                ]
+              }
+            },
+            "age>=25": {
+              "n": 163,
+              "bad_count": 43,
+              "confusion_tn_fp_fn_tp": [
+                62,
+                58,
+                5,
+                38
+              ],
+              "fpr": {
+                "events": 58,
+                "denominator": 120,
+                "rate": 0.48333333333333334,
+                "wilson95": [
+                  0.3958364430105443,
+                  0.5718641958700792
+                ]
+              },
+              "fnr": {
+                "events": 5,
+                "denominator": 43,
+                "rate": 0.11627906976744186,
+                "wilson95": [
+                  0.05070427739804166,
+                  0.24479161810082128
+                ]
+              }
+            }
+          },
+          "30": {
+            "age<30": {
+              "n": 89,
+              "bad_count": 37,
+              "confusion_tn_fp_fn_tp": [
+                22,
+                30,
+                3,
+                34
+              ],
+              "fpr": {
+                "events": 30,
+                "denominator": 52,
+                "rate": 0.5769230769230769,
+                "wilson95": [
+                  0.4419432537390302,
+                  0.7013194791649908
+                ]
+              },
+              "fnr": {
+                "events": 3,
+                "denominator": 37,
+                "rate": 0.08108108108108109,
+                "wilson95": [
+                  0.02796057410044797,
+                  0.2130067934928839
+                ]
+              }
+            },
+            "age>=30": {
+              "n": 111,
+              "bad_count": 23,
+              "confusion_tn_fp_fn_tp": [
+                45,
+                43,
+                3,
+                20
+              ],
+              "fpr": {
+                "events": 43,
+                "denominator": 88,
+                "rate": 0.48863636363636365,
+                "wilson95": [
+                  0.3868786464057155,
+                  0.5913446960184866
+                ]
+              },
+              "fnr": {
+                "events": 3,
+                "denominator": 23,
+                "rate": 0.13043478260869565,
+                "wilson95": [
+                  0.04537659093631238,
+                  0.32127482270095964
+                ]
+              }
+            }
+          },
+          "35": {
+            "age<35": {
+              "n": 124,
+              "bad_count": 46,
+              "confusion_tn_fp_fn_tp": [
+                31,
+                47,
+                4,
+                42
+              ],
+              "fpr": {
+                "events": 47,
+                "denominator": 78,
+                "rate": 0.6025641025641025,
+                "wilson95": [
+                  0.4916185829131174,
+                  0.7038813535561762
+                ]
+              },
+              "fnr": {
+                "events": 4,
+                "denominator": 46,
+                "rate": 0.08695652173913043,
+                "wilson95": [
+                  0.03433586789472588,
+                  0.2032466407411883
+                ]
+              }
+            },
+            "age>=35": {
+              "n": 76,
+              "bad_count": 14,
+              "confusion_tn_fp_fn_tp": [
+                36,
+                26,
+                2,
+                12
+              ],
+              "fpr": {
+                "events": 26,
+                "denominator": 62,
+                "rate": 0.41935483870967744,
+                "wilson95": [
+                  0.3047758590777194,
+                  0.5433441525515342
+                ]
+              },
+              "fnr": {
+                "events": 2,
+                "denominator": 14,
+                "rate": 0.14285714285714285,
+                "wilson95": [
+                  0.040093921271464966,
+                  0.39941379496970353
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "1973-1975 historical German credits; bad credits heavily oversampled.",
+    "Scores describe this benchmark sampling scheme; not Nigerian default risk.",
+    "Age comparisons are descriptive, small-sample and not causal or a fairness certification.",
+    "Combined personal_status_sex cannot reliably recover sex; no sex labels inferred.",
+    "No post-hoc calibration fitted: raw model scores assessed using Brier and fixed-bin reliability tables."
+  ]
+}

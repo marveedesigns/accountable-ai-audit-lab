@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "data_sha256": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f",
+  "source_hashes": {
+    "__init__.py": "34e8a0a07f63afc5a191fd20697d0ee7e0ed1d1fcbe8648cb908e521e3a7e683",
+    "data.py": "6d53d2a23ba5621abef9989ed0fe0a10808421dc8672172ee19317e817c982cc",
+    "experiment.py": "a9a4555bf15a6bd6ee060136fc3720ef8940c834a579a70aa723eb87ac7961eb",
+    "metrics.py": "5d1f8c905d9a36a4bbf02dfe4cff879c2842983387947c8fcaf11d044f9d451e",
+    "reporting.py": "e30389ae9b7970481bbafe1848bf3c3b29a9d7458a869a7aa400f2c3c62b44a9",
+    "review.py": "f1c5145b08206d232cb8d661dfff78037da0d48ba29168fa1e9deb40b4c53316",
+    "server.py": "a47402ff6a6d5cefd1cb6e460d1399ac8e70ca758068dfab4dfb5583a5dc28bc",
+    "requirements.txt": "4ed4beb815c1d769f98d04f548c0fc9af22eb483c4765e5ea5c398e635f6244c"
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0"
+  },
+  "python": "3.13.2",
+  "split_seeds": [
+    42,
+    43
+  ],
+  "threshold_grid": [
+    0.1,
+    0.9,
+    0.01
+  ],
+  "positive_class": "bad credit (original kredit=0)",
+  "primary_age_cut": 30,
+  "sensitivity_age_cuts": [
+    25,
+    35
+  ],
+  "bootstrap_seed": 71,
+  "bootstrap_repeats": 1000,
+  "protocol": "Fixed models; fit train only; choose threshold and model by validation only; no refit; test never used for selection."
+}

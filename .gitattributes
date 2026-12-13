@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Evidence hashes depend on exact bytes, including archived source snapshots.
+artifacts/** -text
