@@ -1,6 +1,6 @@
 # Status — 13 December 2026
 
-First working milestone complete. Owner: this directory only. GitHub publication was explicitly authorized after local verification; a private repository is being prepared under marveedesigns/accountable-ai-audit-lab. No public application deployment, proprietary data or shared environment changes.
+First working milestone complete. Owner: this directory only. GitHub publication was explicitly authorized after local verification. The code, documentation and measured artifacts are pushed to the private repository https://github.com/marveedesigns/accountable-ai-audit-lab on main; visibility and upstream tracking were verified. All seven tests passed again before publication, and the existing evidence manifest verified. Raw downloads, the local environment, review databases and local agent instructions are excluded. No public application deployment, proprietary data or shared environment changes.
 
 ## Completed and measured
 
